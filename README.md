@@ -14,6 +14,8 @@ Japanese PC version 1.04.
   animated captions.
 - **Opening movie in English**: the Part 1 opening's typed narration and its name cards.
 - **Interface and data**: menus, battle logs, cards, character profiles, CG and music titles, achievements.
+- **Text Size setting**: Config > English Patch > Text Size (Standard / Medium / Large / Extra Large) for the
+  story text, with long text boxes split between lines so nothing is cut off.
 - **One installer** for the plain Japanese game. No other patch needed, it also installs over klesun's machine
   translation or an older version of this patch.
 
@@ -21,7 +23,7 @@ Japanese PC version 1.04.
 > Rance X is an adult (18+) game. This is a fan project, not affiliated with AliceSoft or MangaGamer. It contains no
 > game files: you need your own copy of the Japanese game. Please support the official release.
 
-**[Download v2.0.5](https://github.com/narwalstonesun/rance10-english/releases/download/v2.0.5/Rance10-English-Revision-v2.0.5.zip)**
+**[Download v2.0.6](https://github.com/narwalstonesun/rance10-english/releases/download/v2.0.6/Rance10-English-Revision-v2.0.6.zip)**
 · [Installation guide](#installation-guide) · [Dialogue comparisons](docs/COMPARISONS.md) ·
 [Image comparisons](docs/IMAGES.md) · [How it was made](docs/METHOD.md) · [Changelog](CHANGELOG.md) ·
 [Report a problem](../../issues/new/choose)
@@ -134,14 +136,14 @@ update from AliceSoft: <https://www.alicesoft.com/support/rance10.html> (Japanes
 update program), then check `Version.txt` again.
 
 ### Step 3 - Download the patch
-Download [`Rance10-English-Revision-v2.0.5.zip`](https://github.com/narwalstonesun/rance10-english/releases/download/v2.0.5/Rance10-English-Revision-v2.0.5.zip)
+Download [`Rance10-English-Revision-v2.0.6.zip`](https://github.com/narwalstonesun/rance10-english/releases/download/v2.0.6/Rance10-English-Revision-v2.0.6.zip)
 (about 1.1 GB) from the [Releases](https://github.com/narwalstonesun/rance10-english/releases) page. Right-click the zip,
 choose **Extract All...**, and extract it anywhere (for example your Downloads folder). Don't run anything from
 inside the zip without extracting it first.
 
 ### Step 4 - Run the installer
 1. Close the game if it's running.
-2. Open the extracted `Rance10-English-Revision-v2.0.5` folder and double-click **`Install.bat`**.
+2. Open the extracted `Rance10-English-Revision-v2.0.6` folder and double-click **`Install.bat`**.
 3. Windows may show a security warning because the file came from the internet: click **More info → Run anyway**
    (or **Run**). When Windows asks whether to allow changes (administrator rights to write to Program Files), click
    **Yes**.

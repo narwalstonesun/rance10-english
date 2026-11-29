@@ -1,5 +1,28 @@
 # Changelog
 
+## v2.0.6 - 2026-11-29
+Text Size setting and fix round 4 (GitHub #79-#83). Installs over v2.0.5 (or anything older) in place.
+
+**New: Text Size**
+- The settings screen has a new **English Patch** tab (under Gameplay) with **Standard / Medium / Large / Extra Large**
+  for the story text. Standard is the usual look; the larger sizes keep normal line spacing.
+- Each message is re-wrapped for the chosen size. A text box that would no longer fit is shown as two boxes, always
+  between two lines of dialogue, never in the middle of one; voices, the backlog and read-text marks work as before.
+- The lower text box used over event CGs holds fewer lines; it gets its own layout per size (Extra Large is 53 px
+  there so it fits).
+- The setting applies from the next message and is kept in its own small file in the save folder
+  (`EnPatchConfig.asd`), separate from the saves.
+
+**Fixes**
+- The few text boxes that needed five lines no longer run off the bottom of the screen over event CGs at the standard
+  size either.
+- Profile cards (#79): long Skill lines split onto two lines instead of being squeezed.
+- Assistant's speech bubble (#80): normal letter spacing again.
+- Turn-map region panels (#81, #83): all twelve region names in one lettering style, as in the Japanese original;
+  the flags keep their full drop shadow.
+- Place names (#82): Volgo Z (was Borgo Z) and a full pass over place-name spellings on the maps and in the story
+  (Tower of Evil, Baranchi, Prettiria, Laurengrad and others).
+
 ## v2.0.5 - 2026-11-28
 Translation pass, map rework and fix rounds 2 and 3 (GitHub #46, #55, #57-#73). Installs over v2.0.4 (or anything
 older) in place.
