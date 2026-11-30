@@ -1,5 +1,16 @@
 # Changelog
 
+## v2.0.7 - 2026-11-30
+Story wording fix round from player reports (GitHub #85-#96). Installs over v2.0.6 (or anything older) in place.
+
+**Translation**
+- Character events (#85-#92, #94, #95): every line a player marked as stiff in Sill's, Io's, Crane's and
+  Megaforce's events was reworked, natural English first; each scene was then re-read in full and the lines around
+  the reports smoothed too (about 140 lines).
+- Battle tutorial (#88, #93): smoother lines in the first prologue battles; the element stays "None", as in the
+  earlier official Rance games.
+- Quote marks (#96): 17 lines with a quote inside a quote (or a word like 'cause) lost or doubled their quote marks.
+
 ## v2.0.6 - 2026-11-29
 Text Size setting and fix round 4 (GitHub #79-#83). Installs over v2.0.5 (or anything older) in place.
 
