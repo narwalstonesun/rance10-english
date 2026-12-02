@@ -1,5 +1,40 @@
 # Changelog
 
+## v2.1.0 - 2026-12-03
+Optional extras built into the game, two story wording rounds from player reports (GitHub #98-#131) and interface
+fixes (#84, #97, #133-#138). Includes everything prepared for v2.0.8 (never released on its own). Installs over v2.0.7
+(or anything older) in place.
+
+**New: extras inside the game** (nothing changes unless you use them)
+- **Cheats**: a Cheats tab in Config (four pages, off until "Cheats on" is ticked): damage dealt / taken, HP floor,
+  squad max HP, healing, enemy HP; critical, hit and status-effect chances; max AP, AP per round, skill AP cost,
+  skills always activate, once-per-battle skills again, extra rounds, no action limit; EXP, chest chance, medals,
+  card capture / steal, Meal Tickets and Gold Bars never used up. Buttons: +1 Star / +30 Stars for every character,
+  Fill Meal Tickets, +1 Squad Rank (greyed out until a game is loaded). Per-value and page resets.
+- **Saved Squads**: a Squad button on the squad screen opens a list of saved squads (card previews, Unit Bonus);
+  Save as New / Save Over / Rename / Delete, and a one-click Load on each squad (turn map, Battle Prep, a battle's
+  SWAP). A short notice when the loaded squad uses fewer Unit Bonuses than before; the squad stays picked for Save
+  Over. Stored in your save.
+- **Longer names**: up to 10 characters on the name-entry screen (spaces allowed); the story text makes room.
+
+**Translation**
+- Character events (#99-#106, #108-#131): two batches of line-by-line player notes, about 450 lines reworked
+  (natural English first) with the lines around them smoothed, in Sachiko's, Anasel's, Ruberan's, Sanakia's,
+  Torako's, Reset's, Prima's, Nunuhara's, Merim's, Kiku's, Katsuko's, Elenoa's and Crook's events and a few later
+  scenes.
+- Names and terms: Sanakia's old kingdom "Dallas" (official spelling; was "Daras"); "Holy Magic" and "tanuki" as in
+  the official English games; a nameplate title and a pronoun (#133, #134); "Nippon" kept and used throughout (#107).
+- Text Size: preview on the English Patch tab, the text box on screen redraws when the size changes, page breaks at
+  sentence ends wherever possible, new installs start at Medium (a chosen size is kept).
+
+**Interface**
+- Card backs (#136): skill descriptions fit their box, clearer wording.
+- Unit cards: Sachiko (#98: "Baking LV1", profile, shield leader skill "Mr. Hiroshi") and Crook (#128).
+- Log screen (#138): long lines no longer push the newest line below the page.
+- Turn map (#84): panel heading back to AliceSoft's painted "- The War Situation -".
+- Buttons (#97, #135): name-entry buttons in English; title-screen Survey label centred.
+- Free Cities memo (#137): the Diphtheria mayor is "Biyonhou".
+
 ## v2.0.7 - 2026-11-30
 Story wording fix round from player reports (GitHub #85-#96). Installs over v2.0.6 (or anything older) in place.
 

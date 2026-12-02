@@ -16,6 +16,9 @@ Japanese PC version 1.04.
 - **Interface and data**: menus, battle logs, cards, character profiles, CG and music titles, achievements.
 - **Text Size setting**: Config > English Patch > Text Size (Standard / Medium / Large / Extra Large) for the
   story text, with long text boxes split between lines so nothing is cut off.
+- **Optional extras built in** (new in v2.1.0, off unless you use them): a **Cheats** tab in Config, **Saved
+  Squads** on the squad screen (save squads and load one with a click) and names of up to 10 characters. See
+  [Extras](#extras).
 - **One installer** for the plain Japanese game. No other patch needed, it also installs over klesun's machine
   translation or an older version of this patch.
 
@@ -23,7 +26,7 @@ Japanese PC version 1.04.
 > Rance X is an adult (18+) game. This is a fan project, not affiliated with AliceSoft or MangaGamer. It contains no
 > game files: you need your own copy of the Japanese game. Please support the official release.
 
-**[Download v2.0.7](https://github.com/narwalstonesun/rance10-english/releases/download/v2.0.7/Rance10-English-Revision-v2.0.7.zip)**
+**[Download v2.1.0](https://github.com/narwalstonesun/rance10-english/releases/download/v2.1.0/Rance10-English-Revision-v2.1.0.zip)**
 · [Installation guide](#installation-guide) · [Dialogue comparisons](docs/COMPARISONS.md) ·
 [Image comparisons](docs/IMAGES.md) · [How it was made](docs/METHOD.md) · [Changelog](CHANGELOG.md) ·
 [Report a problem](../../issues/new/choose)
@@ -119,6 +122,26 @@ don't really know what to expect after posting this. Also, I don't know Japanese
 **What stays in Japanese**: text painted into the scenery (shop signs, banners), as in the official English
 releases; comments inside saves made before installing; the ending movie (staff roll). Text inside event CGs has not been checked.
 
+## Extras
+
+Built into the game since v2.1.0. Nothing changes unless you use them, and no extra program runs alongside the game.
+
+- **Cheats** (Config > Cheats): off until you tick **Cheats on**. Four pages: damage dealt / taken, an HP floor,
+  squad max HP, healing, enemy HP; critical, hit and status-effect chances; max AP, AP per round, skill AP cost,
+  extra rounds and more; EXP, chest chance, medals, card capture / steal, Meal Tickets and Gold Bars that are never
+  used up. Buttons add Stars to every character, fill Meal Tickets or raise the Squad Rank (they need a loaded game).
+  Every value has its own reset; **Reset all cheats** puts everything back. What you earn while cheats are on (EXP,
+  Stars, items, cards) stays in your save. The cheats themselves are not new (Cheat Engine tables and save editors
+  exist); the point is having them in the game's own settings, switchable at any time.
+- **Saved Squads** (squad screen > **Squad** button, above Unit Bonus): a list of your saved squads with card
+  previews and their Unit Bonus. **Save as New**, **Save Over**, **Rename**, **Delete**, and a **Load** button on
+  each squad that swaps it in with one click; works from the turn map, Battle Prep and a battle's SWAP. Cards your
+  save doesn't have are left out, a newer version of a character is used in place of an older one, and a short
+  notice tells you when the loaded squad uses fewer Unit Bonuses than you had. Squads are stored in your save file.
+- **Longer names**: the name-entry screen takes up to 10 characters (was 5), spaces included.
+
+Saves made with the extras still load after `Restore.bat` (the plain game just ignores them).
+
 ## Installation guide
 
 You need the Japanese PC version of Rance X on Windows and about 6 GB of free disk space while installing (the zip, its extracted files and the backup). It takes
@@ -136,14 +159,14 @@ update from AliceSoft: <https://www.alicesoft.com/support/rance10.html> (Japanes
 update program), then check `Version.txt` again.
 
 ### Step 3 - Download the patch
-Download [`Rance10-English-Revision-v2.0.7.zip`](https://github.com/narwalstonesun/rance10-english/releases/download/v2.0.7/Rance10-English-Revision-v2.0.7.zip)
+Download [`Rance10-English-Revision-v2.1.0.zip`](https://github.com/narwalstonesun/rance10-english/releases/download/v2.1.0/Rance10-English-Revision-v2.1.0.zip)
 (about 1.1 GB) from the [Releases](https://github.com/narwalstonesun/rance10-english/releases) page. Right-click the zip,
 choose **Extract All...**, and extract it anywhere (for example your Downloads folder). Don't run anything from
 inside the zip without extracting it first.
 
 ### Step 4 - Run the installer
 1. Close the game if it's running.
-2. Open the extracted `Rance10-English-Revision-v2.0.7` folder and double-click **`Install.bat`**.
+2. Open the extracted `Rance10-English-Revision-v2.1.0` folder and double-click **`Install.bat`**.
 3. Windows may show a security warning because the file came from the internet: click **More info → Run anyway**
    (or **Run**). When Windows asks whether to allow changes (administrator rights to write to Program Files), click
    **Yes**.
