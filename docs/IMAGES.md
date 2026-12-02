@@ -18,7 +18,8 @@ The Japanese original is always shown first. Click any image for full size. Ever
 ## In the game
 
 Screenshots taken in the game (1920x1080, scaled down) with the same saves and the same clicks: the official
-Japanese 1.04 game first, then the same screen with this patch. All from the opening of the game.
+Japanese 1.04 game first, then the same screen with this patch (the English side taken again with v2.1.0). All
+from the opening of the game.
 
 Turn map:
 
