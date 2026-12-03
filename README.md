@@ -16,8 +16,8 @@ Japanese PC version 1.04.
 - **Interface and data**: menus, battle logs, cards, character profiles, CG and music titles, achievements.
 - **Text Size setting**: Config > English Patch > Text Size (Standard / Medium / Large / Extra Large) for the
   story text, with long text boxes split between lines so nothing is cut off.
-- **Optional extras built in** (new in v2.1.0, off unless you use them): a **Cheats** tab in Config, **Saved
-  Squads** on the squad screen (save squads and load one with a click) and names of up to 10 characters. See
+- **Optional extras built in** (new in v2.1.0, off until you switch them on in Config > English Patch): a
+  **Cheats** tab in Config, **Saved Squads** on the squad screen (save squads and load one with a click) and names of up to 10 characters. See
   [Extras](#extras).
 - **One installer** for the plain Japanese game. No other patch needed, it also installs over klesun's machine
   translation or an older version of this patch.
@@ -124,10 +124,12 @@ releases; comments inside saves made before installing; the ending movie (staff 
 
 ## Extras
 
-Built into the game since v2.1.0. Nothing changes unless you use them, and no extra program runs alongside the game.
+Built into the game since v2.1.0. Both are **off by default**: tick **Saved Squads** and / or **Cheats** under
+"Extras" in Config > English Patch to switch them on (untick to hide them again). No extra program runs alongside the
+game.
 
-- **Cheats** (Config > Cheats): off until you tick **Cheats on**. Four pages: damage dealt / taken, an HP floor,
-  squad max HP, healing, enemy HP; critical, hit and status-effect chances; max AP, AP per round, skill AP cost,
+- **Cheats** (Config > Cheats, once switched on): the tab has its own **Cheats on** switch for the values. Four
+  pages: damage dealt / taken, an HP floor, squad max HP, healing, enemy HP; critical, hit and status-effect chances; max AP, AP per round, skill AP cost,
   extra rounds and more; EXP, chest chance, medals, card capture / steal, Meal Tickets and Gold Bars that are never
   used up. Buttons add Stars to every character, fill Meal Tickets or raise the Squad Rank (they need a loaded game).
   Every value has its own reset; **Reset all cheats** puts everything back. What you earn while cheats are on (EXP,

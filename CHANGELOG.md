@@ -5,8 +5,8 @@ Optional extras built into the game, two story wording rounds from player report
 fixes (#84, #97, #133-#138). Includes everything prepared for v2.0.8 (never released on its own). Installs over v2.0.7
 (or anything older) in place.
 
-**New: extras inside the game** (nothing changes unless you use them)
-- **Cheats**: a Cheats tab in Config (four pages, off until "Cheats on" is ticked): damage dealt / taken, HP floor,
+**New: extras inside the game** (both off by default: switch them on under "Extras" in Config > English Patch)
+- **Cheats**: a Cheats tab in Config (four pages; the values apply while the tab's "Cheats on" is ticked): damage dealt / taken, HP floor,
   squad max HP, healing, enemy HP; critical, hit and status-effect chances; max AP, AP per round, skill AP cost,
   skills always activate, once-per-battle skills again, extra rounds, no action limit; EXP, chest chance, medals,
   card capture / steal, Meal Tickets and Gold Bars never used up. Buttons: +1 Star / +30 Stars for every character,
