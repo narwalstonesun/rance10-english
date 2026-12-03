@@ -1,5 +1,15 @@
 # Changelog
 
+## v2.1.1 - 2026-12-03
+Small fix round (GitHub #132, #139, #140). Installs over v2.1.0 (or anything older) in place; over v2.1.0 only
+Rance10.ain and the Part 1 opening movie change.
+
+- Battle log (#140): the game started a new row at 60 characters, a limit sized for full-width Japanese; English rows
+  now take up to 100, so a skill and its result stay on one row.
+- Opening movie (#132): two narration cards reworded ("For thousands of years, they were terrorized and plundered,
+  forced to live lives of misery." / "And then, one day... disaster struck.").
+- Pronoun (#139): Copandon is "she" in a line that had "he"; the dialogue was checked for other such slips.
+
 ## v2.1.0 - 2026-12-03
 Optional extras built into the game, two story wording rounds from player reports (GitHub #98-#131) and interface
 fixes (#84, #97, #133-#138). Includes everything prepared for v2.0.8 (never released on its own). Installs over v2.0.7
