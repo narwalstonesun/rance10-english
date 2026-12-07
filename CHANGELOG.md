@@ -1,5 +1,22 @@
 # Changelog
 
+## v2.1.2 - 2026-12-08
+Big story wording round for the early game from player reports (GitHub #141-#167), plus interface fixes (#150, #164,
+#168-#170). Installs over v2.1.1 (or anything older) in place.
+
+- Story wording, Turn 1 to the start of Turn 2 (#141-#149, #163, #165-#167): the Turn 1 briefings and missions, the
+  Kalar rescue operation, the scenes between Turn 1 and Turn 2 and the Turn 2 opening, reworded from the reporter's
+  marks, checked against the Japanese and reread in full. The machine-translated parts of these scenes were
+  retranslated with the same polish notes.
+- Meal Tickets (#142-#145, #159-#163, #165, #167): Terra, Pluepet, Sheila, Arlcoate, Kou, Lia, Magic, Kimchi, Vivid
+  Kalar, Full Kalar, Aegis. General Staff HQ scene and Serachrolas (#149, #151).
+- Unit cards (#152-#158): Arlcoate, Julia, Kou, Lia, Magic, Sheila reworded; Oluore's and Juno's pronouns fixed.
+- Names and terms: Magic Smith (official English, was Magic Ironsmith); "Kalar" always capitalised; "Divine Tools".
+- War maps (#150, #170): last Japanese commander tags translated; the story maps' HQ / rebel flags lettered in English.
+- Text Size (#164): a sentence continuing into the next message no longer breaks early at Medium and larger sizes.
+- Saved Squads (#168, #169): the button says "Squad" again; the squad screen works with one click after the Squad panel.
+- Thanks to Guideman95, whose scene-by-scene reports (22 issues in this round) drove most of these changes.
+
 ## v2.1.1 - 2026-12-03
 Small fix round (GitHub #132, #139, #140). Installs over v2.1.0 (or anything older) in place; over v2.1.0 only
 Rance10.ain and the Part 1 opening movie change.
